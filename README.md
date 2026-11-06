@@ -1,6 +1,8 @@
 # Inskin
 
-Application Android pour lecture, écriture, émulation et organisation de tags NFC/RFID et implants. Conçue en **Kotlin + Jetpack Compose**, avec une architecture modulaire et extensible (Flows, périphériques externes type Proxmark, etc.).
+**Inskin** est une **application mobile et tout-support** pour la gestion, la lecture, l'écriture, l'émulation et le suivi des produits **NFC/RFID**, conçue notamment et spécifiquement pour les **implants sous-cutanés Dangerous Things** avec des options avancées pour la gestion de ces implants et leur suivi (cycles d'écriture EEPROM, profils de santé, coffre-fort de clés, automatisation nodale et pont matériel Proxmark3).
+
+Développée en **Kotlin + Jetpack Compose** avec un thème sombre monochrome immersif.
 
 ---
 
