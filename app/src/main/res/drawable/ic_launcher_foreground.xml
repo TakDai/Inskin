@@ -1,9 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo Inskin : une empreinte qui est aussi une antenne, avec la capsule de l'implant au centre. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-  <path
-      android:fillColor="#FFFFFF"
-      android:pathData="M48,24h12v60h-12z"/>
+  <group
+      android:translateX="26"
+      android:translateY="26"
+      android:scaleX="0.875"
+      android:scaleY="0.875">
+    <path
+        android:pathData="M12 40V27a20 20 0 0 1 40 0v10a20 20 0 0 1-9 16.700"
+        android:strokeColor="#000000"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M12.800 48.500A20 20 0 0 0 32 57"
+        android:strokeColor="#000000"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M44.500 40V27a12.500 12.500 0 0 0-25 0v10a12.500 12.500 0 0 0 12.500 12.500"
+        android:strokeColor="#000000"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M27.3,26.2a4.7,4.7 0 0 1 9.4,0v11.6a4.7,4.7 0 0 1 -9.4,0z"/>
+  </group>
 </vector>
