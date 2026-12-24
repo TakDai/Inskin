@@ -22,6 +22,7 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.window.Dialog
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.inskin.app.pcunlock.*
 import com.inskin.app.ui.theme.AccentColor
@@ -573,10 +574,7 @@ private fun AddPcDialog(
     var requireNfc by remember { mutableStateOf(true) }
     var passwordVisible by remember { mutableStateOf(false) }
 
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        containerColor = MonochromeColors.darkGray1
-    ) {
+    Dialog(onDismissRequest = onDismiss) {
         Card(
             colors = CardDefaults.cardColors(containerColor = MonochromeColors.darkGray1),
             shape = RoundedCornerShape(20.dp)
@@ -600,7 +598,7 @@ private fun AddPcDialog(
                     onValueChange = { name = it },
                     label = { Text("Nom du PC", color = MonochromeColors.lightGray2) },
                     modifier = Modifier.fillMaxWidth(),
-                    colors = TextFieldDefaults.outlinedTextFieldColors(
+                    colors = OutlinedTextFieldDefaults.colors(
                         focusedBorderColor = accentColor.color,
                         unfocusedBorderColor = MonochromeColors.gray2,
                         focusedTextColor = MonochromeColors.white,
@@ -688,7 +686,7 @@ private fun AddPcDialog(
                             )
                         }
                     },
-                    colors = TextFieldDefaults.outlinedTextFieldColors(
+                    colors = OutlinedTextFieldDefaults.colors(
                         focusedBorderColor = accentColor.color,
                         unfocusedBorderColor = MonochromeColors.gray2,
                         focusedTextColor = MonochromeColors.white,
@@ -778,10 +776,7 @@ private fun PcDetailsDialog(
     var requireNfc by remember { mutableStateOf(pc.requireNfcScan) }
     var passwordVisible by remember { mutableStateOf(false) }
 
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        containerColor = MonochromeColors.darkGray1
-    ) {
+    Dialog(onDismissRequest = onDismiss) {
         Card(
             colors = CardDefaults.cardColors(containerColor = MonochromeColors.darkGray1),
             shape = RoundedCornerShape(20.dp)
@@ -804,7 +799,7 @@ private fun PcDetailsDialog(
                     onValueChange = { name = it },
                     label = { Text("Nom", color = MonochromeColors.lightGray2) },
                     modifier = Modifier.fillMaxWidth(),
-                    colors = TextFieldDefaults.outlinedTextFieldColors(
+                    colors = OutlinedTextFieldDefaults.colors(
                         focusedBorderColor = accentColor.color,
                         unfocusedBorderColor = MonochromeColors.gray2,
                         focusedTextColor = MonochromeColors.white,
@@ -827,7 +822,7 @@ private fun PcDetailsDialog(
                             )
                         }
                     },
-                    colors = TextFieldDefaults.outlinedTextFieldColors(
+                    colors = OutlinedTextFieldDefaults.colors(
                         focusedBorderColor = accentColor.color,
                         unfocusedBorderColor = MonochromeColors.gray2,
                         focusedTextColor = MonochromeColors.white,
